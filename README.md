@@ -87,6 +87,7 @@ Built plugins, e-commerce stores, dashboards, and API-driven systems
 
 Boosted performance and client conversions significantly
 
+<hr>
 
 💬 Ask Me About
 
@@ -102,6 +103,7 @@ Cloud-native deployments with AWS, Docker, Kubernetes
 
 AI & LLM integrations into real-world products
 
+<hr>
 
 🤖 AI, Automation & Modern Tech Work
 
@@ -119,6 +121,7 @@ AI-assisted data extraction, scraping, and process automation using Python
 
 Using AI copilots to speed up development, testing, debugging, and documentation
 
+<hr>
 
 🔗 Let’s Connect
 
