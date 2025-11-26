@@ -5,6 +5,7 @@ Hi, I’m Syed Ali Abbas 👋 — a Senior Software Engineer, Architect, and Tec
 
 I specialize in turning complex business problems into clean, scalable engineering solutions. Whether it's designing microservices that handle millions of users, optimizing systems using distributed cloud architecture, or leading full-stack development from front-end UX to back-end infrastructure, I bring clarity, speed, and reliability to every project.
 
+<hr>
 
 🚀 What I Do
 
@@ -24,6 +25,7 @@ I specialize in turning complex business problems into clean, scalable engineeri
 
 📦 Enterprise Data Solutions — BigQuery, Redshift, Elasticsearch, PostgreSQL, RDS
 
+<hr>
 
 🛠 Tech Stack
 Languages
@@ -50,6 +52,7 @@ Other Expertise
 Microservices • Distributed Systems • API Design • System Architecture
 Unit Testing • Automated QA • Agile & Scrum • Team Leadership
 
+<hr>
 
 🧩 Professional Highlights
 💼 Technical Lead — Ilsa Interactive
