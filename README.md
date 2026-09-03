@@ -1,7 +1,7 @@
 ⭐ Syed Ali Abbas — Full-Stack Architect | Problem Solver | Technical Lead | Principal Sofware Engineer
 13+ Years • Software Engineering • Scalable Architecture • AI-Driven Solutions
 
-Hi, I’m Syed Ali Abbas 👋 — a Senior Software Engineer, Architect, and Technical Lead with over 13 years of experience building scalable, secure, and high-performance systems across Healthcare, E-commerce, Finance, and Enterprise SaaS.
+Hi, I’m Syed Ali Abbas 👋 — a Senior Software Engineer, Architect, and Technical Lead with over 15 years of experience building scalable, secure, and high-performance systems across Healthcare, E-commerce, Finance, and Enterprise SaaS.
 
 I specialize in turning complex business problems into clean, scalable engineering solutions. Whether it's designing microservices that handle millions of users, optimizing systems using distributed cloud architecture, or leading full-stack development from front-end UX to back-end infrastructure, I bring clarity, speed, and reliability to every project.
 
